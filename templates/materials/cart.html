@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Ваша корзина | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<h1 class="page-title">🛒 Корзина покупателя</h1>
+
+<div style="background-color: white; border-radius: 8px; padding: 25px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+    <table style="width: 100%; border-collapse: collapse; text-align: left; margin-bottom: 20px;">
+        <thead>
+            <tr style="border-bottom: 2px solid #ddd; color: #777;">
+                <th style="padding: 10px 0;">Товар</th>
+                <th>Количество</th>
+                <th>Цена за ед.</th>
+                <th>Итого</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 15px 0; font-weight: bold;">Газобетонный блок D500 (Демо-товар)</td>
+                <td>100 шт.</td>
+                <td>150.00 руб.</td>
+                <td>15 000.00 руб.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 15px 0; font-weight: bold;">Портландцемент М400 (Демо-товар)</td>
+                <td>10 мешков</td>
+                <td>450.00 руб.</td>
+                <td>4 500.00 руб.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="display: flex; justify-content: space-between; align-items: center; border-top: 2px solid #2c3e50; padding-top: 20px;">
+        <span style="font-size: 20px; font-weight: bold;">Общая стоимость: <span style="color: #e67e22;">19 500.00 руб.</span></span>
+        <div>
+            <a href="{% url 'materials:product_list' %}" style="background-color: #7f8c8d; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-right: 10px;">Вернуться в каталог</a>
+            <button onclick="alert('Оформление заказа будет доступно в следующих лабораторных работах!')" class="btn" style="border: none; cursor: pointer; font-size: 16px;">Оформить заказ</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

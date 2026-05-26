@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}Наши заводы-производители{% endblock %}
+
+{% block content %}
+<h1 class="page-title">🏢 Заводы-производители и партнеры</h1>
+<div style="display: grid; gap: 15px;">
+    {% for manufacturer in manufacturers %}
+    <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+        <h2>{{ manufacturer.name }}</h2>
+        <p style="color: #7f8c8d; font-size: 14px;">Страна производства: <strong>{{ manufacturer.country }}</strong></p>
+        <a href="{% url 'materials:manufacturer_detail' manufacturer.id %}" style="display: inline-block; margin-top: 10px; color: #e67e22; text-decoration: none;">Подробнее о заводе &rarr;</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

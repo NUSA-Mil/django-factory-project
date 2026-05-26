@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Отзывы клиентов завода{% endblock %}
+
+{% block content %}
+<h1 class="page-title">💬 Мнения и отзывы наших заказчиков</h1>
+<div style="display: flex; flex-direction: column; gap: 20px;">
+    {% for review in reviews %}
+    <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+            <strong>👤 {{ review.user.username }}</strong>
+            <span style="color: #e67e22; font-weight: bold;">Оценка: {{ review.rating }}/5 ★</span>
+        </div>
+        <p style="color: #7f8c8d; font-size: 13px; margin-bottom: 10px;">Товар: <a href="{% url 'materials:product_detail' review.product.id %}" style="color: #2c3e50; font-weight: bold;">{{ review.product.name }}</a></p>
+        <p style="font-style: italic; color: #444;">"{{ review.text|truncatewords:20 }}"</p>
+        <a href="{% url 'materials:review_detail' review.id %}" style="font-size: 13px; color: #34495e; display: inline-block; margin-top: 10px;">Читать отзыв полностью &rarr;</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

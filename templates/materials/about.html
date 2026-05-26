@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block title %}О компании | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<h1 class="page-title">О нашем предприятии</h1>
+
+<div style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center; margin-bottom: 40px;">
+    <div style="flex: 1; min-width: 300px;">
+        <p style="line-height: 1.6; margin-bottom: 15px; font-size: 16px;">
+            Наш завод строительных материалов был основан в 2012 году как небольшое производство извести. Сегодня — это высокотехнологичный промышленный комплекс, снабжающий материалами крупнейшие жилые комплексы и инфраструктурные объекты страны.
+        </p>
+        <p style="line-height: 1.6; font-size: 16px;">
+            Мы используем передовое немецкое оборудование автоклавного твердения, что позволяет достигать идеальной геометрической точности блоков с отклонением не более 1 мм.
+        </p>
+    </div>
+    <div style="flex: 1; min-width: 300px; text-align: center;">
+        <div style="background-color: #2c3e50; color: white; padding: 30px; border-radius: 8px;">
+            <span style="font-size: 48px; font-weight: bold; color: #e67e22;">14+ лет</span>
+            <p style="font-size: 18px; margin-top: 10px;">Безупречной работы на рынке</p>
+        </div>
+    </div>
+</div>
+
+<h2 class="page-title">География наших складов</h2>
+<p style="margin-bottom: 20px;">На данный момент продукция завода доступна для самовывоза и оперативной доставки со следующих узлов логистики:</p>
+<a href="{% url 'materials:warehouse_list' %}" class="btn">Посмотреть адреса и контакты складов</a>
+{% endblock %}

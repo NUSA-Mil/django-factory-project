@@ -1,0 +1,18 @@
+# Виртуальное окружение
+venv/
+.venv/
+ENV/
+env/
+
+# Секреты и локальные настройки
+.env
+
+# Кэш Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Системные мусорные файлы Windows / macOS
+.DS_Store
+Thumbs.db

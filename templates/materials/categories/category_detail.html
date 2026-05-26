@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Категория {{ category.name }}{% endblock %}
+
+{% block content %}
+<a href="{% url 'materials:category_list' %}" style="color: #777; text-decoration: none;">&larr; Все категории</a>
+<h1 class="page-title" style="margin-top: 15px;">Продукция из раздела: {{ category.name }}</h1>
+<p style="margin-bottom: 30px; color: #555;">{{ category.description }}</p>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px;">
+    {% for product in category.products.all %}
+    <div style="background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+        <h4 style="color: #2c3e50; min-height: 40px;">{{ product.name }}</h4>
+        <p style="color: #e67e22; font-weight: bold; margin: 10px 0;">{{ product.price }} руб.</p>
+        <a href="{% url 'materials:product_detail' product.id %}" style="font-size: 14px; color: #34495e;">Перейти к товару</a>
+    </div>
+    {% empty %}
+    <p>В этой категории пока нет товаров.</p>
+    {% endfor %}
+</div>
+{% endblock %}

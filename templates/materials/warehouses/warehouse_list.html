@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Пункты выдачи и склады{% endblock %}
+
+{% block content %}
+<h1 class="page-title">📍 Логистические узлы и склады завода</h1>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+    {% for warehouse in warehouses %}
+    <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border-left: 5px solid #2c3e50;">
+        <h3 style="color: #2c3e50; margin-bottom: 10px;">{{ warehouse.name }}</h3>
+        <p style="color: #555; font-size: 14px; margin-bottom: 5px;">🏠 {{ warehouse.address }}</p>
+        <p style="color: #555; font-size: 14px; margin-bottom: 15px;">📞 {{ warehouse.phone }}</p>
+        <a href="{% url 'materials:warehouse_detail' warehouse.id %}" style="color: #e67e22; text-decoration: none; font-weight: bold; font-size: 14px;">Посмотреть запасы стройматериалов &rarr;</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
