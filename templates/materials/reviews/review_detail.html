@@ -1,13 +1,21 @@
 {% extends 'base.html' %}
 
-{% block title %}Отзыв от {{ review.user.username }}{% endblock %}
+{% block title %}Отзыв от {{ review.user.user.username }}{% endblock %}
 
 {% block content %}
-<h1 class="page-title">Полный текст отзыва</h1>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+    <a href="{% url 'materials:review_list' %}" style="color: #7f8c8d; text-decoration: none;">&larr; Вернуться ко всем отзывам</a>
+    
+    <div style="display: flex; gap: 10px;">
+        <a href="{% url 'materials:review_update' review.id %}" style="background-color: #3498db; color: white; padding: 6px 14px; text-decoration: none; border-radius: 4px; font-size: 13px;">✏️ Редактировать отзыв</a>
+        <a href="{% url 'materials:review_delete' review.id %}" style="background-color: #e74c3c; color: white; padding: 6px 14px; text-decoration: none; border-radius: 4px; font-size: 13px;">🗑️ Удалить отзыв</a>
+    </div>
+</div>
+
 <div style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
     <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 15px;">
         <div>
-            <h3 style="color: #2c3e50;">Покупатель: {{ review.user.username }}</h3>
+            <h3 style="color: #2c3e50;">Покупатель: {{ review.user.user.username }}</h3>
             <p style="font-size: 13px; color: #999;">Опубликовано: {{ review.created_at|date:"d.m.Y H:i" }}</p>
         </div>
         <div style="font-size: 24px; color: #e67e22; font-weight: bold;">{{ review.rating }} / 5 ★</div>
@@ -15,10 +23,8 @@
     
     <p style="margin-bottom: 20px; font-size: 14px;"><strong>Материал приобретения:</strong> <a href="{% url 'materials:product_detail' review.product.id %}" style="color: #e67e22;">{{ review.product.name }}</a></p>
     
-    <div style="background: #f9f9f9; padding: 20px; border-radius: 4px; border-left: 4px solid #e67e22; font-size: 16px; line-height: 1.6; font-style: italic; color: #333;">
+    <div style="background: #f9f9f9; padding: 20px; border-radius: 4px; border-left: 4px solid #e67e22; font-size: 16px; line-height: 1.6; font-style: italic; color: #333; white-space: pre-line;">
         "{{ review.text }}"
     </div>
-    <br>
-    <a href="{% url 'materials:review_list' %}" class="btn">Вернуться ко всем отзывам</a>
 </div>
 {% endblock %}

@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block title %}{% if form.instance.pk %}Редактирование завода{% else %}Добавление завода{% endif %}{% endblock %}
+
+{% block content %}
+<a href="{% url 'materials:manufacturer_list' %}" style="color: #777; text-decoration: none;">&larr; Назад к списку</a>
+
+<h1 class="page-title" style="margin-top: 15px;">
+    {% if form.instance.pk %}✏️ Редактирование производителя: "{{ form.instance.name }}"{% else %}➕ Регистрация нового завода-партнера{% endif %}
+</h1>
+
+<div style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); max-width: 600px;">
+    <form method="post">
+        {% csrf_token %}
+        
+        {% for field in form %}
+            <div style="margin-bottom: 20px;">
+                <label style="display: block; font-weight: bold; margin-bottom: 8px; color: #2c3e50;">{{ field.label }}</label>
+                <div class="form-field-wrapper">
+                    {{ field }}
+                </div>
+                {% if field.help_text %}
+                    <small style="color: #777; display: block; margin-top: 4px;">{{ field.help_text }}</small>
+                {% endif %}
+                {% for error in field.errors %}
+                    <p style="color: #e74c3c; font-size: 13px; margin-top: 4px;">⚠ {{ error }}</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+
+        <div style="display: flex; gap: 15px; margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+            <button type="submit" class="btn" style="border: none; cursor: pointer; font-size: 15px;">Сохранить партнера</button>
+            <a href="{% url 'materials:manufacturer_list' %}" style="background-color: #95a5a6; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-size: 15px;">Отмена</a>
+        </div>
+    </form>
+</div>
+
+<style>
+    input[type="text"], textarea, select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+    textarea { min-height: 140px; resize: vertical; }
+</style>
+{% endblock %}
