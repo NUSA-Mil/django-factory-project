@@ -9,15 +9,19 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / '.env')
 
 # Безопасность: получение секретного ключа и режима отладки из .env
-SECRET_KEY = os.getenv('DJANGO_SECRET_KEY')
+SECRET_KEY = os.getenv('DJANGO_SECRET_KEY', 'django-insecure-local-development-key-12345')
 DEBUG = os.getenv('DJANGO_DEBUG', 'False') == 'True'
+
+# Включаем отладку принудительно, если в .env пусто, чтобы видеть точные ошибки вместо 500
+if os.getenv('DJANGO_DEBUG') is None:
+    DEBUG = True
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 
 
 # Определение установленных приложений
 INSTALLED_APPS = [
-    'jazzmin',
+    'jazzmin',  # Должен быть строго выше admin
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -44,8 +48,10 @@ ROOT_URLCONF = 'core.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        # Указываем Django искать шаблоны в нашей корневой папке 'templates'
-        'DIRS': [BASE_DIR / 'templates'],
+        'DIRS': [
+            BASE_DIR / 'templates',      # глобальные шаблоны (base.html, includes)
+            BASE_DIR / 'materials',      # чтобы Django видел папку front внутри materials
+        ],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -60,15 +66,11 @@ TEMPLATES = [
 WSGI_APPLICATION = 'core.wsgi.application'
 
 
-# Конфигурация базы данных PostgreSQL
+# Конфигурация локальной базы данных SQLite
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': os.getenv('DB_NAME'),
-        'USER': os.getenv('DB_USER'),
-        'PASSWORD': os.getenv('DB_PASSWORD'),
-        'HOST': os.getenv('DB_HOST'),
-        'PORT': os.getenv('DB_PORT'),
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
@@ -101,17 +103,8 @@ MEDIA_ROOT = BASE_DIR / 'media'
 # Тип первичного ключа по умолчанию
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-# Функция-помощник для поиска аватара (добавьте её ПЕРЕД словарем JAZZMIN_SETTINGS)
-def get_user_avatar(user):
-    try:
-        # Проверяем, есть ли у пользователя связанный профиль UserProfile
-        if hasattr(user, 'profile') and user.profile.avatar:
-            return user.profile.avatar.url
-    except Exception:
-        pass
-    # Если профиля нет или аватар не загружен — отдаем стандартную иконку AdminLTE
-    return '/static/vendor/adminlte/img/user2-160x160.jpg'
 
+# Настройки панели JAZZMIN
 JAZZMIN_SETTINGS = {
     "site_title": "Администрация СтройМатЗавод",
     "site_header": "СтройМатЗавод",
@@ -119,19 +112,13 @@ JAZZMIN_SETTINGS = {
     "welcome_sign": "Добро пожаловать в систему управления заводом!",
     "copyright": "Завод Стройматериалов ООО",
     "search_model": ["materials.Product"],
-    
-    # ИСПРАВЛЕНО: передаем функцию вместо строки, чтобы аватар подтягивался из UserProfile
-    "user_avatar": get_user_avatar,
-
+    "user_avatar": None,
     "topmenu_links": [
-        {"name": "Главная сайта", "url": "materials:home", "permissions": ["auth.view_user"]},
-        {"name": "Каталог на сайте", "url": "materials:product_list"},
+        {"name": "Главная сайта", "url": "admin:index", "permissions": ["auth.view_user"]},
         {"apps": ["materials"]},
     ],
-
     "show_sidebar": True,
     "navigation_expanded": True,
-    
     "icons": {
         "auth": "fas fa-users-cog",
         "auth.Group": "fas fa-users",
@@ -146,7 +133,6 @@ JAZZMIN_SETTINGS = {
         "materials.Cart": "fas fa-shopping-cart",
         "materials.CartItem": "fas fa-shopping-basket",
     },
-    
     "order_with_respect_to": [
         "materials.Product", 
         "materials.Category", 
@@ -175,11 +161,7 @@ JAZZMIN_UI_TWEAKS = {
     "sidebar_nav_legacy_style": False,
     "sidebar_nav_flat_style": False,
     "theme": "flatly",
-    
-    # ИСПРАВЛЕНО: Удалена строка "dark_mode_theme": None
-    # Вместо неё включаем корректный режим поддержки тем оформления:
     "theme_mode": "auto", 
-    
     "button_classes": {
         "primary": "btn-outline-primary",
         "secondary": "btn-outline-secondary",

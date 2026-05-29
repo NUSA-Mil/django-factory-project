@@ -1,0 +1,381 @@
+<mxfile host="app.diagrams.net" agent="DjangoFactoryScript">
+  <diagram id="CleanLogicalSchemaPage" name="Логическая схема (Бизнес-поля)">
+    <mxGraphModel dx="984" dy="572" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="log_auth_group" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Группы пользователей" vertex="1">
+          <mxGeometry height="56" width="220" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_group_row_0" parent="log_auth_group" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_group_row_0_txt" parent="log_auth_group_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Название группы" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Базовые пользователи" vertex="1">
+          <mxGeometry height="212" width="220" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_0" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_0_txt" parent="log_auth_user_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Имя пользователя" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_1" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_1_txt" parent="log_auth_user_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Пароль" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_2" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_2_txt" parent="log_auth_user_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Электронная почта" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_3" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_3_txt" parent="log_auth_user_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Статус суперпользователя" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_4" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_4_txt" parent="log_auth_user_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Статус персонала" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_5" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_5_txt" parent="log_auth_user_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Статус активен" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_6" parent="log_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_6_txt" parent="log_auth_user_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Дата регистрации" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Роли" vertex="1">
+          <mxGeometry height="82" width="220" x="400" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_0" parent="log_materials_role" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_0_txt" parent="log_materials_role_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Название роли" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_1" parent="log_materials_role" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_1_txt" parent="log_materials_role_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Группа прав системы" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Профили пользователей" vertex="1">
+          <mxGeometry height="160" width="220" x="400" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_0" parent="log_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_0_txt" parent="log_materials_userprofile_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Номер телефона" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_1" parent="log_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_1_txt" parent="log_materials_userprofile_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Биография" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_2" parent="log_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_2_txt" parent="log_materials_userprofile_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Аватар профиля" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_3" parent="log_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_3_txt" parent="log_materials_userprofile_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Роль пользователя" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_4" parent="log_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_4_txt" parent="log_materials_userprofile_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Данные пользователя" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Категории товаров" vertex="1">
+          <mxGeometry height="108" width="220" x="1480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_0" parent="log_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_0_txt" parent="log_materials_category_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Название категории" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_1" parent="log_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_1_txt" parent="log_materials_category_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Описание категории" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_2" parent="log_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_2_txt" parent="log_materials_category_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Изображение категории" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Производители" vertex="1">
+          <mxGeometry height="108" width="220" x="1480" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_0" parent="log_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_0_txt" parent="log_materials_manufacturer_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Название компании" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_1" parent="log_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_1_txt" parent="log_materials_manufacturer_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Страна производства" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_2" parent="log_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_2_txt" parent="log_materials_manufacturer_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Описание производителя" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_4" edge="1" parent="log_materials_manufacturer" source="log_materials_product_row_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_manufacturer_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Товары / Стройматериалы" vertex="1">
+          <mxGeometry height="238" width="220" x="1120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_0" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_0_txt" parent="log_materials_product_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Наименование товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_1" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_1_txt" parent="log_materials_product_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Категория товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_2" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_2_txt" parent="log_materials_product_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Производитель товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_3" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_3_txt" parent="log_materials_product_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Цена за единицу" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_4" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_4_txt" parent="log_materials_product_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Единица измерения" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_5" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_5_txt" parent="log_materials_product_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Подробное описание" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_6" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_6_txt" parent="log_materials_product_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Изображение товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_7" parent="log_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_7_txt" parent="log_materials_product_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Статус в наличии" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Склады" vertex="1">
+          <mxGeometry height="108" width="220" x="1480" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_0" parent="log_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_0_txt" parent="log_materials_warehouse_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Название склада" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_1" parent="log_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_1_txt" parent="log_materials_warehouse_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Адрес склада" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_2" parent="log_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_2_txt" parent="log_materials_warehouse_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Телефон склада" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Запасы на складах" vertex="1">
+          <mxGeometry height="108" width="220" x="1120" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_0" parent="log_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_0_txt" parent="log_materials_stock_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Количество товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_1" parent="log_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_1_txt" parent="log_materials_stock_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Товар" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_2" parent="log_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_2_txt" parent="log_materials_stock_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Склад" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Отзывы к товарам" vertex="1">
+          <mxGeometry height="160" width="220" x="760" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_0" parent="log_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_0_txt" parent="log_materials_review_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Товар" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_1" parent="log_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_1_txt" parent="log_materials_review_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Автор отзыва" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_2" parent="log_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_2_txt" parent="log_materials_review_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Оценка товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_3" parent="log_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_3_txt" parent="log_materials_review_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Текст отзыва" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_4" parent="log_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_4_txt" parent="log_materials_review_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Дата публикации" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Корзины" vertex="1">
+          <mxGeometry height="82" width="220" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_0" parent="log_materials_cart" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_0_txt" parent="log_materials_cart_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Владелец корзины" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_1" parent="log_materials_cart" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_1_txt" parent="log_materials_cart_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Дата создания" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" value="Товары в корзине" vertex="1">
+          <mxGeometry height="108" width="220" x="760" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_0" parent="log_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_0_txt" parent="log_materials_cartitem_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Корзина" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_1" parent="log_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_1_txt" parent="log_materials_cartitem_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Товар" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_2" parent="log_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="220" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_2_txt" parent="log_materials_cartitem_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="Количество товара" vertex="1">
+          <mxGeometry height="26" width="220" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_0" edge="1" parent="1" source="log_materials_role_row_1" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="log_auth_group_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_1" edge="1" parent="1" source="log_materials_userprofile_row_4" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=1.007;entryY=0.095;entryDx=0;entryDy=0;entryPerimeter=0;" target="log_auth_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="log_materials_role_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="280" />
+              <mxPoint x="710" y="193" />
+              <mxPoint x="660" y="193" />
+              <mxPoint x="660" y="103" />
+            </Array>
+            <mxPoint x="620" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="log_edge_3" edge="1" parent="1" source="log_materials_product_row_1" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_category_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_5" edge="1" parent="1" source="log_materials_stock_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="683" />
+              <mxPoint x="1390" y="283" />
+            </Array>
+            <mxPoint x="1370" y="689.9999999999998" as="sourcePoint" />
+            <mxPoint x="1350" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="log_edge_6" edge="1" parent="1" source="log_materials_stock_row_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_warehouse_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_7" edge="1" parent="1" source="log_materials_review_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1110" y="283" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="log_edge_8" edge="1" parent="1" source="log_materials_review_row_1" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="log_materials_userprofile_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="309" />
+              <mxPoint x="690" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="log_edge_9" edge="1" parent="1" source="log_materials_cart_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="log_materials_userprofile_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="603" />
+              <mxPoint x="310" y="282.9999999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="log_edge_10" edge="1" parent="1" source="log_materials_cartitem_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="log_materials_cart_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_11" edge="1" parent="1" source="log_materials_cartitem_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1110" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

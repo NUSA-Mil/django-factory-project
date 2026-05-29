@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+
+{% block title %}Ваша корзина | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<h1 class="page-title">🛒 Корзина покупателя</h1>
+
+<div class="card">
+    {% if cart and cart.items.all %}
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Товар</th>
+                <th style="text-align: center;">Количество</th>
+                <th>Цена за ед.</th>
+                <th>Итого</th>
+                <th style="text-align: center;">Действие</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in cart.items.all %}
+            <tr>
+                <td style="font-weight: bold;">
+                    <a href="{% url 'materials:product_detail' item.product.id %}" style="color: #2c3e50; text-decoration: none;">
+                        {{ item.product.name }}
+                    </a>
+                </td>
+                <td style="text-align: center;">
+                    <div style="display: flex; justify-content: center; align-items: center; gap: 8px;">
+                        <form method="post" action="{% url 'materials:update_cart_item' item.id %}" style="display:inline;">
+                            {% csrf_token %}
+                            <button type="submit" name="action" value="decrease" style="padding: 2px 8px; cursor: pointer; background: #eee; border: 1px solid #ccc; border-radius: 3px; font-weight: bold;">-</button>
+                        </form>
+                        
+                        <span style="font-weight: bold; font-size: 15px; width: 45px; display: inline-block; text-align: center;">{{ item.quantity }}</span>
+                        
+                        <form method="post" action="{% url 'materials:update_cart_item' item.id %}" style="display:inline;">
+                            {% csrf_token %}
+                            <button type="submit" name="action" value="increase" style="padding: 2px 8px; cursor: pointer; background: #eee; border: 1px solid #ccc; border-radius: 3px; font-weight: bold;">+</button>
+                        </form>
+                        <span style="color: #777; font-size: 13px; margin-left: 4px;">{{ item.product.unit }}</span>
+                    </div>
+                </td>
+                <td>{{ item.product.price }} руб.</td>
+                <td class="price-color">{{ item.item_total_price }} руб.</td>
+                <td style="text-align: center;">
+                    <a href="{% url 'materials:remove_from_cart' item.id %}" class="delete-link" style="font-size: 14px;" onclick="return confirm('Удалить данный материал из спецификации поставки?')">🗑️ Удалить</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="flex-between" style="border-top: 2px solid #2c3e50; padding-top: 20px; flex-wrap: wrap; gap: 15px;">
+        <span style="font-size: 20px; font-weight: bold;">Общая стоимость поставки: <span class="price-color">{{ cart.total_price }} руб.</span></span>
+        <div>
+            <a href="{% url 'materials:product_list' %}" class="btn" style="background-color: #7f8c8d; margin-right: 10px;">&larr; Назад в каталог</a>
+            <a href="#" class="btn" onclick="alert('Заказ успешно сформирован! Отдел снабжения завода свяжется с вами для согласования даты отгрузки.')">Оформить поставку материалов</a>
+        </div>
+    </div>
+    {% else %}
+    <div style="text-align: center; padding: 40px 0;">
+        <p style="font-size: 18px; color: #777; margin-bottom: 20px;">Ваша корзина пуста.</p>
+        <a href="{% url 'materials:product_list' %}" class="btn">Перейти в каталог товаров</a>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

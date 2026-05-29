@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ warehouse.name }} | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<div class="flex-between" style="align-items: center; margin-bottom: 20px;">
+    <a href="{% url 'materials:warehouse_list' %}" style="color: #7f8c8d; text-decoration: none;">&larr; Ко всем складам</a>
+    <div class="flex gap-10">
+        <a href="{% url 'materials:warehouse_update' warehouse.id %}" class="btn" style="background-color: #3498db; padding: 6px 14px; font-size: 13px;">✏️ Редактировать склад</a>
+        <a href="{% url 'materials:warehouse_delete' warehouse.id %}" class="btn" style="background-color: #e74c3c; padding: 6px 14px; font-size: 13px;">🗑️ Удалить склад</a>
+    </div>
+</div>
+
+<div class="card">
+    <h1 class="page-title" style="margin-top: 0; margin-bottom: 20px;">{{ warehouse.name }}</h1>
+    
+    <div style="display: grid; gap: 15px;">
+        <div style="padding: 12px; background: #f9f9f9; border-radius: 6px;">
+            <strong style="color: #2c3e50;">📍 Полный адрес:</strong>
+            <p style="margin-top: 5px; color: #555;">{{ warehouse.address }}</p>
+        </div>
+        
+        <div style="padding: 12px; background: #f9f9f9; border-radius: 6px;">
+            <strong style="color: #2c3e50;">📞 Контактный телефон:</strong>
+            <p style="margin-top: 5px; color: #555;">{{ warehouse.phone }}</p>
+        </div>
+        
+        {% if warehouse.email %}
+        <div style="padding: 12px; background: #f9f9f9; border-radius: 6px;">
+            <strong style="color: #2c3e50;">✉️ Email для связи:</strong>
+            <p style="margin-top: 5px; color: #555;">{{ warehouse.email }}</p>
+        </div>
+        {% endif %}
+        
+        {% if warehouse.working_hours %}
+        <div style="padding: 12px; background: #f9f9f9; border-radius: 6px;">
+            <strong style="color: #2c3e50;">🕒 Режим работы:</strong>
+            <p style="margin-top: 5px; color: #555;">{{ warehouse.working_hours }}</p>
+        </div>
+        {% endif %}
+        
+        {% if warehouse.description %}
+        <div style="padding: 12px; background: #f9f9f9; border-radius: 6px;">
+            <strong style="color: #2c3e50;">📋 Дополнительная информация:</strong>
+            <p style="margin-top: 5px; color: #555; line-height: 1.6;">{{ warehouse.description }}</p>
+        </div>
+        {% endif %}
+    </div>
+    
+    <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
+        <a href="{% url 'materials:warehouse_list' %}" class="btn" style="background-color: #7f8c8d;">&larr; Вернуться к списку складов</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block title %}{% if form.instance.pk %}Редактирование товара{% else %}Добавление товара{% endif %}{% endblock %}
+
+{% block content %}
+<a href="{% url 'materials:product_list' %}" style="color: #777; text-decoration: none;">&larr; Назад в каталог</a>
+
+<h1 class="page-title" style="margin-top: 15px;">
+    {% if form.instance.pk %}✏️ Редактирование товара: "{{ form.instance.name }}"{% else %}➕ Карточка новой строительной продукции{% endif %}
+</h1>
+
+<div class="form-container" style="max-width: 700px;">
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        
+        {% for field in form %}
+            <div class="form-group">
+                <label>{{ field.label }}</label>
+                {{ field }}
+                {% if field.help_text %}
+                    <small class="help-text">{{ field.help_text }}</small>
+                {% endif %}
+                {% for error in field.errors %}
+                    <p class="error-text">⚠ {{ error }}</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+
+        <div class="flex gap-15" style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+            <button type="submit" class="btn" style="border: none; cursor: pointer;">Сохранить в номенклатуру</button>
+            <a href="{% url 'materials:product_list' %}" class="btn" style="background-color: #95a5a6;">Отмена</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

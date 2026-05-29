@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ product.name }} | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<div class="flex-between" style="align-items: center; margin-bottom: 20px;">
+    <a href="{% url 'materials:product_list' %}" style="color: #7f8c8d; text-decoration: none;">&larr; Назад в каталог</a>
+    <div class="flex gap-10">
+        <a href="{% url 'materials:product_update' product.id %}" class="btn" style="background-color: #3498db; padding: 6px 14px; font-size: 13px;">✏️ Изменить описание</a>
+        <a href="{% url 'materials:product_delete' product.id %}" class="btn" style="background-color: #e74c3c; padding: 6px 14px; font-size: 13px;">🗑️ Удалить товар</a>
+    </div>
+</div>
+
+<div class="card" style="display: flex; flex-wrap: wrap; gap: 40px; padding: 30px;">
+    <div style="flex: 1; min-width: 300px;">
+        {% if product.image %}
+            <img src="{{ product.image.url }}" alt="{{ product.name }}" style="width: 100%; max-height: 450px; object-fit: contain; border-radius: 4px;">
+        {% else %}
+            <div style="width: 100%; height: 300px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #777; border-radius: 4px;">Нет фото товара</div>
+        {% endif %}
+    </div>
+    
+    <div style="flex: 1; min-width: 300px;">
+        <h1 style="color: #2c3e50; margin-bottom: 15px;">{{ product.name }}</h1>
+        <div class="price-color" style="font-size: 28px; margin-bottom: 20px;">
+            {{ product.price }} руб. <span style="font-size: 16px; color: #555;">за {{ product.unit }}</span>
+        </div>
+        
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 25px;">
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 10px 0; color: #777;">Категория:</td>
+                <td style="font-weight: bold;"><a href="{% url 'materials:category_detail' product.category.id %}" style="color: #2c3e50;">{{ product.category.name }}</a></td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 10px 0; color: #777;">Производитель:</td>
+                <td style="font-weight: bold;"><a href="{% url 'materials:manufacturer_detail' product.manufacturer.id %}" style="color: #2c3e50;">{{ product.manufacturer.name }}</a></td>
+            </tr>
+            <tr style="border-bottom: 1px solid #eee;">
+                <td style="padding: 10px 0; color: #777;">Статус:</td>
+                <td>{% if product.is_available %}<span style="color: green; font-weight: bold;">✔ В наличии</span>{% else %}<span style="color: red;">✕ Под заказ</span>{% endif %}</td>
+            </tr>
+        </table>
+        
+        <h3 style="margin-bottom: 10px; color: #2c3e50;">Описание товара:</h3>
+        <p style="line-height: 1.6; color: #555; margin-bottom: 25px; white-space: pre-line;">{{ product.description }}</p>
+        
+        <button onclick="alert('Товар добавлен в демо-корзину!')" class="btn" style="border: none; width: 100%; font-size: 18px; cursor: pointer;">Добавить в корзину</button>
+    </div>
+</div>
+{% endblock %}

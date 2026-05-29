@@ -1,0 +1,1143 @@
+<mxfile host="app.diagrams.net" agent="DjangoFactoryScript" pages="2">
+  <diagram id="PhysPageID" name="1. Физическая схема (БД)">
+    <mxGraphModel dx="703" dy="409" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="phys_auth_group" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="auth_group" vertex="1">
+          <mxGeometry height="82" width="260" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_0" parent="phys_auth_group" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_0_c1" parent="phys_auth_group_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_0_c2" parent="phys_auth_group_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_0_c3" parent="phys_auth_group_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_1" parent="phys_auth_group" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_1_c1" parent="phys_auth_group_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_1_c2" parent="phys_auth_group_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_group_row_1_c3" parent="phys_auth_group_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(150)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="auth_user" vertex="1">
+          <mxGeometry height="238" width="260" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_0" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_0_c1" parent="phys_auth_user_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_0_c2" parent="phys_auth_user_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_0_c3" parent="phys_auth_user_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_1" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_1_c1" parent="phys_auth_user_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_1_c2" parent="phys_auth_user_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="username" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_1_c3" parent="phys_auth_user_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(150)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_2" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_2_c1" parent="phys_auth_user_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_2_c2" parent="phys_auth_user_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="password" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_2_c3" parent="phys_auth_user_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(128)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_3" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_3_c1" parent="phys_auth_user_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_3_c2" parent="phys_auth_user_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="email" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_3_c3" parent="phys_auth_user_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(254)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_4" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_4_c1" parent="phys_auth_user_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_4_c2" parent="phys_auth_user_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="is_superuser" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_4_c3" parent="phys_auth_user_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="boolean" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_5" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_5_c1" parent="phys_auth_user_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_5_c2" parent="phys_auth_user_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="is_staff" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_5_c3" parent="phys_auth_user_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="boolean" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_6" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_6_c1" parent="phys_auth_user_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_6_c2" parent="phys_auth_user_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="is_active" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_6_c3" parent="phys_auth_user_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="boolean" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_7" parent="phys_auth_user" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_7_c1" parent="phys_auth_user_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_7_c2" parent="phys_auth_user_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="date_joined" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_auth_user_row_7_c3" parent="phys_auth_user_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="timestamp" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_role" vertex="1">
+          <mxGeometry height="108" width="260" x="400" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_0" parent="phys_materials_role" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_0_c1" parent="phys_materials_role_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_0_c2" parent="phys_materials_role_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_0_c3" parent="phys_materials_role_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_1" parent="phys_materials_role" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_1_c1" parent="phys_materials_role_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_1_c2" parent="phys_materials_role_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_1_c3" parent="phys_materials_role_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(50)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_2" parent="phys_materials_role" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_2_c1" parent="phys_materials_role_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_2_c2" parent="phys_materials_role_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="django_group_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_role_row_2_c3" parent="phys_materials_role_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_userprofile" vertex="1">
+          <mxGeometry height="186" width="260" x="400" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_0" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_0_c1" parent="phys_materials_userprofile_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_0_c2" parent="phys_materials_userprofile_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_0_c3" parent="phys_materials_userprofile_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_1" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_1_c1" parent="phys_materials_userprofile_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_1_c2" parent="phys_materials_userprofile_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="phone" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_1_c3" parent="phys_materials_userprofile_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(20)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_2" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_2_c1" parent="phys_materials_userprofile_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_2_c2" parent="phys_materials_userprofile_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="bio" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_2_c3" parent="phys_materials_userprofile_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_3" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_3_c1" parent="phys_materials_userprofile_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_3_c2" parent="phys_materials_userprofile_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="avatar" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_3_c3" parent="phys_materials_userprofile_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_4" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_4_c1" parent="phys_materials_userprofile_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_4_c2" parent="phys_materials_userprofile_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="role_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_4_c3" parent="phys_materials_userprofile_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_5" parent="phys_materials_userprofile" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_5_c1" parent="phys_materials_userprofile_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_5_c2" parent="phys_materials_userprofile_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="user_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_userprofile_row_5_c3" parent="phys_materials_userprofile_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_category" vertex="1">
+          <mxGeometry height="134" width="260" x="1480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_0" parent="phys_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_0_c1" parent="phys_materials_category_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_0_c2" parent="phys_materials_category_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_0_c3" parent="phys_materials_category_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_1" parent="phys_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_1_c1" parent="phys_materials_category_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_1_c2" parent="phys_materials_category_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_1_c3" parent="phys_materials_category_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_2" parent="phys_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_2_c1" parent="phys_materials_category_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_2_c2" parent="phys_materials_category_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="description" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_2_c3" parent="phys_materials_category_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_3" parent="phys_materials_category" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_3_c1" parent="phys_materials_category_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_3_c2" parent="phys_materials_category_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="image" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_category_row_3_c3" parent="phys_materials_category_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_manufacturer" vertex="1">
+          <mxGeometry height="134" width="260" x="1630" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_0" parent="phys_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_0_c1" parent="phys_materials_manufacturer_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_0_c2" parent="phys_materials_manufacturer_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_0_c3" parent="phys_materials_manufacturer_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_1" parent="phys_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_1_c1" parent="phys_materials_manufacturer_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_1_c2" parent="phys_materials_manufacturer_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_1_c3" parent="phys_materials_manufacturer_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(150)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_2" parent="phys_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_2_c1" parent="phys_materials_manufacturer_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_2_c2" parent="phys_materials_manufacturer_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="country" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_2_c3" parent="phys_materials_manufacturer_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_3" parent="phys_materials_manufacturer" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_3_c1" parent="phys_materials_manufacturer_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_3_c2" parent="phys_materials_manufacturer_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="description" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_manufacturer_row_3_c3" parent="phys_materials_manufacturer_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_product" vertex="1">
+          <mxGeometry height="264" width="260" x="1120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_0" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_0_c1" parent="phys_materials_product_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_0_c2" parent="phys_materials_product_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_0_c3" parent="phys_materials_product_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_1" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_1_c1" parent="phys_materials_product_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_1_c2" parent="phys_materials_product_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_1_c3" parent="phys_materials_product_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(200)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_2" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_2_c1" parent="phys_materials_product_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_2_c2" parent="phys_materials_product_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="price" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_2_c3" parent="phys_materials_product_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="numeric(10,2)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_3" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_3_c1" parent="phys_materials_product_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_3_c2" parent="phys_materials_product_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="unit" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_3_c3" parent="phys_materials_product_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(20)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_4" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_4_c1" parent="phys_materials_product_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_4_c2" parent="phys_materials_product_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="description" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_4_c3" parent="phys_materials_product_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_5" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_5_c1" parent="phys_materials_product_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_5_c2" parent="phys_materials_product_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="image" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_5_c3" parent="phys_materials_product_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_6" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_6_c1" parent="phys_materials_product_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_6_c2" parent="phys_materials_product_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="is_available" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_6_c3" parent="phys_materials_product_row_6" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="boolean" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_7" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_7_c1" parent="phys_materials_product_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_7_c2" parent="phys_materials_product_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="category_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_7_c3" parent="phys_materials_product_row_7" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_8" parent="phys_materials_product" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_8_c1" parent="phys_materials_product_row_8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_8_c2" parent="phys_materials_product_row_8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="manufacturer_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_product_row_8_c3" parent="phys_materials_product_row_8" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_warehouse" vertex="1">
+          <mxGeometry height="134" width="260" x="1480" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_0" parent="phys_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_0_c1" parent="phys_materials_warehouse_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_0_c2" parent="phys_materials_warehouse_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_0_c3" parent="phys_materials_warehouse_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_1" parent="phys_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_1_c1" parent="phys_materials_warehouse_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_1_c2" parent="phys_materials_warehouse_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="name" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_1_c3" parent="phys_materials_warehouse_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(100)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_2" parent="phys_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_2_c1" parent="phys_materials_warehouse_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_2_c2" parent="phys_materials_warehouse_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="address" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_2_c3" parent="phys_materials_warehouse_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(255)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_3" parent="phys_materials_warehouse" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_3_c1" parent="phys_materials_warehouse_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_3_c2" parent="phys_materials_warehouse_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="phone" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_warehouse_row_3_c3" parent="phys_materials_warehouse_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="varchar(20)" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_stock" vertex="1">
+          <mxGeometry height="134" width="260" x="1120" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_0" parent="phys_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_0_c1" parent="phys_materials_stock_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_0_c2" parent="phys_materials_stock_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_0_c3" parent="phys_materials_stock_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_1" parent="phys_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_1_c1" parent="phys_materials_stock_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_1_c2" parent="phys_materials_stock_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="quantity" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_1_c3" parent="phys_materials_stock_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_2" parent="phys_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_2_c1" parent="phys_materials_stock_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_2_c2" parent="phys_materials_stock_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="product_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_2_c3" parent="phys_materials_stock_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_3" parent="phys_materials_stock" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_3_c1" parent="phys_materials_stock_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_3_c2" parent="phys_materials_stock_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="warehouse_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_stock_row_3_c3" parent="phys_materials_stock_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_review" vertex="1">
+          <mxGeometry height="186" width="260" x="760" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_0" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_0_c1" parent="phys_materials_review_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_0_c2" parent="phys_materials_review_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_0_c3" parent="phys_materials_review_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_1" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_1_c1" parent="phys_materials_review_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_1_c2" parent="phys_materials_review_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="rating" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_1_c3" parent="phys_materials_review_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_2" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_2_c1" parent="phys_materials_review_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_2_c2" parent="phys_materials_review_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_2_c3" parent="phys_materials_review_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="text" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_3" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_3_c1" parent="phys_materials_review_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_3_c2" parent="phys_materials_review_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="created_at" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_3_c3" parent="phys_materials_review_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="timestamp" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_4" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_4_c1" parent="phys_materials_review_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_4_c2" parent="phys_materials_review_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="product_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_4_c3" parent="phys_materials_review_row_4" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_5" parent="phys_materials_review" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_5_c1" parent="phys_materials_review_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_5_c2" parent="phys_materials_review_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="user_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_review_row_5_c3" parent="phys_materials_review_row_5" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_cart" vertex="1">
+          <mxGeometry height="108" width="260" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_0" parent="phys_materials_cart" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_0_c1" parent="phys_materials_cart_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_0_c2" parent="phys_materials_cart_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_0_c3" parent="phys_materials_cart_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_1" parent="phys_materials_cart" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_1_c1" parent="phys_materials_cart_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_1_c2" parent="phys_materials_cart_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="created_at" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_1_c3" parent="phys_materials_cart_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="timestamp" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_2" parent="phys_materials_cart" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_2_c1" parent="phys_materials_cart_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_2_c2" parent="phys_materials_cart_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="user_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cart_row_2_c3" parent="phys_materials_cart_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=1;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#EAEAEA;strokeColor=#000000;html=1;" value="materials_cartitem" vertex="1">
+          <mxGeometry height="134" width="260" x="760" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_0" parent="phys_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_0_c1" parent="phys_materials_cartitem_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="PK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_0_c2" parent="phys_materials_cartitem_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=4;html=1;" value="id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_0_c3" parent="phys_materials_cartitem_row_0" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_1" parent="phys_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_1_c1" parent="phys_materials_cartitem_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_1_c2" parent="phys_materials_cartitem_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="quantity" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_1_c3" parent="phys_materials_cartitem_row_1" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_2" parent="phys_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_2_c1" parent="phys_materials_cartitem_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_2_c2" parent="phys_materials_cartitem_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="cart_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_2_c3" parent="phys_materials_cartitem_row_2" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_3" parent="phys_materials_cartitem" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" value="" vertex="1">
+          <mxGeometry height="26" width="260" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_3_c1" parent="phys_materials_cartitem_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;fontFamily=Arial;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="FK" vertex="1">
+          <mxGeometry height="26" width="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_3_c2" parent="phys_materials_cartitem_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" value="product_id" vertex="1">
+          <mxGeometry height="26" width="135" x="35" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_materials_cartitem_row_3_c3" parent="phys_materials_cartitem_row_3" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=6;fontFamily=Arial;fontSize=10;fontColor=#555555;html=1;" value="int" vertex="1">
+          <mxGeometry height="26" width="90" x="170" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_0" edge="1" parent="1" source="phys_materials_role_row_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="phys_auth_group_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_1" edge="1" parent="1" source="phys_materials_userprofile_row_5" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="phys_auth_user_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_2" edge="1" parent="1" source="phys_materials_userprofile_row_4" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="phys_materials_role_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="387" />
+              <mxPoint x="370" y="103" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phys_edge_3" edge="1" parent="1" source="phys_materials_product_row_7" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="phys_materials_category_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_4" edge="1" parent="1" source="phys_materials_product_row_8" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="phys_materials_manufacturer_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_5" edge="1" parent="1" source="phys_materials_stock_row_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="phys_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1400" y="620" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phys_edge_6" edge="1" parent="1" source="phys_materials_stock_row_3" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="phys_materials_warehouse_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_7" edge="1" parent="1" source="phys_materials_review_row_4" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=-0.001;entryY=0.111;entryDx=0;entryDy=0;entryPerimeter=0;" target="phys_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_8" edge="1" parent="1" source="phys_materials_review_row_5" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="413" />
+              <mxPoint x="680" y="294" />
+            </Array>
+            <mxPoint x="760.0000000000002" y="424" as="sourcePoint" />
+            <mxPoint x="659.9999999999998" y="294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phys_edge_9" edge="1" parent="1" source="phys_materials_cart_row_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" target="phys_materials_userprofile_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="655" />
+              <mxPoint x="720" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phys_edge_10" edge="1" parent="1" source="phys_materials_cartitem_row_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="phys_materials_cart_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="phys_edge_11" edge="1" parent="1" source="phys_materials_cartitem_row_3" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="phys_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="681" />
+              <mxPoint x="1080" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YesadmgHaUI1Q66dayna-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LogPageID" name="2. Логическая схема (Только бизнес-поля)">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="log_auth_group" value="Группы пользователей" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="220" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_group_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_group">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_group_row_0_txt" value="Название группы" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_group_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user" value="Базовые пользователи" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="240" width="220" height="212" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_0_txt" value="Имя пользователя" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_1_txt" value="Пароль" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_2_txt" value="Электронная почта" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_3" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="108" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_3_txt" value="Статус суперпользователя" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_3">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_4" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="134" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_4_txt" value="Статус персонала" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_4">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_5" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="160" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_5_txt" value="Статус активен" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_5">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_6" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_auth_user">
+          <mxGeometry y="186" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_auth_user_row_6_txt" value="Дата регистрации" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_auth_user_row_6">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role" value="Роли" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="60" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_role">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_0_txt" value="Название роли" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_role_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_role">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_role_row_1_txt" value="Группа прав системы" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_role_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile" value="Профили пользователей" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="240" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_userprofile">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_0_txt" value="Номер телефона" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_userprofile_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_userprofile">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_1_txt" value="Биография" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_userprofile_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_userprofile">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_2_txt" value="Аватар профиля" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_userprofile_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_3" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_userprofile">
+          <mxGeometry y="108" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_3_txt" value="Роль пользователя" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_userprofile_row_3">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_4" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_userprofile">
+          <mxGeometry y="134" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_userprofile_row_4_txt" value="Данные пользователя" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_userprofile_row_4">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category" value="Категории товаров" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="120" width="220" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_category">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_0_txt" value="Название категории" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_category_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_category">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_1_txt" value="Описание категории" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_category_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_category">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_category_row_2_txt" value="Изображение категории" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_category_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer" value="Производители" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="380" width="220" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_manufacturer">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_0_txt" value="Название компании" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_manufacturer_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_manufacturer">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_1_txt" value="Страна производства" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_manufacturer_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_manufacturer">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_manufacturer_row_2_txt" value="Описание производителя" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_manufacturer_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product" value="Товары / Стройматериалы" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="240" width="220" height="238" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_0_txt" value="Наименование товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_1_txt" value="Категория товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_2_txt" value="Производитель товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_3" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="108" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_3_txt" value="Цена за единицу" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_3">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_4" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="134" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_4_txt" value="Единица измерения" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_4">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_5" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="160" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_5_txt" value="Подробное описание" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_5">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_6" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="186" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_6_txt" value="Изображение товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_6">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_7" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_product">
+          <mxGeometry y="212" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_product_row_7_txt" value="Статус в наличии" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_product_row_7">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse" value="Склады" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="640" width="220" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_warehouse">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_0_txt" value="Название склада" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_warehouse_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_warehouse">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_1_txt" value="Адрес склада" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_warehouse_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_warehouse">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_warehouse_row_2_txt" value="Телефон склада" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_warehouse_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock" value="Запасы на складах" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="640" width="220" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_stock">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_0_txt" value="Количество товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_stock_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_stock">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_1_txt" value="Товар" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_stock_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_stock">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_stock_row_2_txt" value="Склад" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_stock_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review" value="Отзывы к товарам" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="240" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_review">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_0_txt" value="Товар" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_review_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_review">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_1_txt" value="Автор отзыва" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_review_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_review">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_2_txt" value="Оценка товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_review_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_3" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_review">
+          <mxGeometry y="108" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_3_txt" value="Текст отзыва" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_review_row_3">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_4" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_review">
+          <mxGeometry y="134" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_review_row_4_txt" value="Дата публикации" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_review_row_4">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart" value="Корзины" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="560" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_cart">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_0_txt" value="Владелец tobacco / корзины" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_cart_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_cart">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cart_row_1_txt" value="Дата создания" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_cart_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem" value="Товары в корзине" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableRows;rowLines=1;columnLines=0;fontFamily=Arial;fontSize=12;fontStyle=1;align=center;fillColor=#F5F5F5;strokeColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="560" width="220" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_0" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_cartitem">
+          <mxGeometry y="30" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_0_txt" value="Корзина" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_cartitem_row_0">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_1" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_cartitem">
+          <mxGeometry y="56" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_1_txt" value="Товар" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_cartitem_row_1">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_2" value="" style="shape=tableRow;horizontal=1;startSize=0;swimlaneHead=0;swimlaneBody=0;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];html=1;" vertex="1" parent="log_materials_cartitem">
+          <mxGeometry y="82" width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_materials_cartitem_row_2_txt" value="Количество товара" style="shape=partialRectangle;connectable=0;fillColor=none;top=0;left=0;bottom=0;right=0;align=left;verticalAlign=middle;spacingLeft=10;fontFamily=Arial;fontSize=11;fontStyle=0;html=1;" vertex="1" parent="log_materials_cartitem_row_2">
+          <mxGeometry width="220" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_0" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_role_row_1" target="log_auth_group_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_1" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_userprofile_row_4" target="log_auth_user_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_2" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_userprofile_row_3" target="log_materials_role_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_3" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_product_row_1" target="log_materials_category_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_4" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_product_row_2" target="log_materials_manufacturer_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_5" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_stock_row_1" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_6" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_stock_row_2" target="log_materials_warehouse_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_7" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_review_row_0" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_8" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_review_row_1" target="log_materials_userprofile_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_9" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERone;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_cart_row_0" target="log_materials_userprofile_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_10" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_cartitem_row_0" target="log_materials_cart_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="log_edge_11" style="edgeStyle=orthogonalEdgeStyle;fontSize=10;html=1;endArrow=ERone;startArrow=ERmany;endSize=8;startSize=8;rounded=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="log_materials_cartitem_row_1" target="log_materials_product_row_0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

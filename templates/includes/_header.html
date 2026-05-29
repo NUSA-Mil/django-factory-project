@@ -1,0 +1,18 @@
+{% load static %}
+<header style="background-color: #2c3e50; color: white; padding: 15px 20px;">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <a href="{% url 'materials:home' %}" style="color: white; text-decoration: none; font-size: 24px; font-weight: bold;">🏭 Завод СМ</a>
+            <nav style="display: flex; gap: 20px;">
+                <a href="{% url 'materials:product_list' %}" style="color: #ecf0f1; text-decoration: none;">Каталог</a>
+                <a href="{% url 'materials:category_list' %}" style="color: #ecf0f1; text-decoration: none;">Категории</a>
+                <a href="{% url 'materials:manufacturer_list' %}" style="color: #ecf0f1; text-decoration: none;">Заводы</a>
+                <a href="{% url 'materials:review_list' %}" style="color: #ecf0f1; text-decoration: none;">Отзывы</a>
+                <a href="{% url 'materials:about' %}" style="color: #ecf0f1; text-decoration: none;">О компании</a>
+            </nav>
+        </div>
+        <div>
+            <a href="{% url 'materials:cart' %}" style="background-color: #e67e22; color: white; padding: 8px 16px; border-radius: 5px; text-decoration: none; font-weight: bold;">🛒 Корзина</a>
+        </div>
+    </div>
+</header>

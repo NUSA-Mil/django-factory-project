@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная | Завод Стройматериалов{% endblock %}
+
+{% block content %}
+<div class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200') no-repeat center center/cover; padding: 80px 40px; text-align: center; color: white; border-radius: 8px; margin-bottom: 40px;">
+    <h1 style="font-size: 42px; margin-bottom: 15px;">Надежные материалы для вашей стройки</h1>
+    <p style="font-size: 18px; margin-bottom: 25px; max-width: 700px; margin-left: auto; margin-right: auto;">Мы производим газобетон, облицовочный кирпич, сухие смеси и теплоизоляцию по самым жестким государственным стандартам качества.</p>
+    <a href="{% url 'materials:product_list' %}" class="btn" style="font-size: 18px;">Перейти в каталог продукции</a>
+</div>
+
+<h2 class="page-title">Наши ключевые преимущества</h2>
+<div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+    <div class="card" style="border-top: 4px solid #e67e22;">
+        <h3>Быстрая доставка</h3>
+        <p style="color: #666; margin-top: 10px;">Собственный автопарк и развитая сеть складов позволяют отгружать продукцию в день заказа.</p>
+    </div>
+    <div class="card" style="border-top: 4px solid #e67e22;">
+        <h3>Собственная лаборатория</h3>
+        <p style="color: #666; margin-top: 10px;">Каждая партия бетона и сухих смесей проходит жесткий ультразвуковой и механический контроль.</p>
+    </div>
+    <div class="card" style="border-top: 4px solid #e67e22;">
+        <h3>Прямые цены</h3>
+        <p style="color: #666; margin-top: 10px;">Вы покупаете напрямую у завода-изготовителя без наценок посредников и дилеров.</p>
+    </div>
+</div>
+{% endblock %}
